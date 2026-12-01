@@ -1,0 +1,10 @@
+# Bookvault: copies sent by API, and a fulfilment member
+
+The editor, in the conductor's session, 1 December 2026, with an attached debrief on print-on-demand shipping (Bookvault focus; the debrief is his material, kept with him): "Hi, here is the Amazon link https://amzn.eu/d/05J3o0kr. Now, can you look at this attached brief, which basically I would like to implement something like this because I already have some customers and people who want to send the book, but Amazon is not a good place to do it. So this seems like a great solution because I can just push it ... or one of the accounts here that we can create, maybe a sales or a distributor or even a drop shipping account that we can have here, or a fulfillment account that we can sort of agent we can set up here. Then you can have API access to this service, and then you can use it to send it. To send books. What do you reckon? Across the UK and Portugal, if not Europe."
+
+Then: "yes, start on the Bookvault files and draft the role", with Bookvault's quote (189 x 246 custom, perfect bound, gloss, 70gsm cream, 133 colour pages: £5.22 a copy in the UK for 1 to 99 copies, $11.78 in the US), and "i will create the account now ... done".
+
+The conductor's reading:
+- Two routes: buyers through a shop connected to Bookvault (no agent sees an address); the editor's own sends through a fulfilment member with API access, one order per yes.
+- The interior goes as it is: Bookvault's help ("What is bleed", read 1 December 2026) asks for bleed only where artwork reaches the trimmed edge, and nothing in the interior does. The cover is redrawn for Bookvault's spine width and 3 mm bleed, once his chosen paper gives the width.
+- The fulfilment member is a draft (team/conductor/staffing/fulfilment/), for security's review and his agreement; nothing staffed, no key, no order yet.
