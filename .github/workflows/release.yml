@@ -131,6 +131,10 @@ jobs:
           mkdir -p _site/rc2/upload/kdp
           cp lab/experiments/83-kdp-print/kdp-interior-133.pdf _site/rc2/upload/kdp/one-human-nine-agents-kdp-interior.pdf 2>/dev/null || echo "::warning::no frozen KDP interior in lab/experiments/83-kdp-print"
           cp lab/experiments/83-kdp-print/kdp-cover-134-white.pdf _site/rc2/upload/kdp/one-human-nine-agents-kdp-cover.pdf 2>/dev/null || echo "::warning::no frozen KDP cover in lab/experiments/83-kdp-print"
+          # the Bookvault cover (the editor, 1 December 2026, brief 2026-12-01 01; LAB 84); the interior is the KDP one
+          mkdir -p _site/rc2/upload/bookvault
+          cp lab/experiments/84-bookvault-print/bookvault-cover-134-white80.pdf _site/rc2/upload/bookvault/one-human-nine-agents-bookvault-cover.pdf 2>/dev/null || echo "::warning::no Bookvault cover in lab/experiments/84-bookvault-print"
+          cp lab/experiments/83-kdp-print/kdp-interior-133.pdf _site/rc2/upload/bookvault/one-human-nine-agents-bookvault-interior.pdf 2>/dev/null || echo "::warning::no interior for Bookvault"
           cp lab/experiments/44-designer-print-cover/leanpub-cover-1800x2700.png _site/rc2/upload/ 2>/dev/null || echo "::warning::no Leanpub cover in lab/experiments/44-designer-print-cover"
       - name: the interior's printed page count, for the cover (publisher 051; written to the site so every member can read it; warns, never stops the release)
         continue-on-error: true
