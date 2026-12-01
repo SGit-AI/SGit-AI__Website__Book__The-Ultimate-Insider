@@ -14,3 +14,7 @@ The conductor's reading:
 The editor: "yeah, let's try to send a printed copy to my uk address", then (chosen in the session) his account's billing address, Delivery Group Tracked Economy, and a draft order he confirms and pays in the portal. The API key was saved at his word on the "Full Access" environment (a network secret for api.bookvault.app; nobody in a session sees it), after the conductor pointed out that every session there can use it.
 
 Placed through the API as a transient order (no title set-up fee; SKU 080UWMPB246H189W: White 80gsm Bond, matte, perfect bound, 246 x 189 mm; 134 colour pages; files from rc2/upload/bookvault/), validated first, then placed with payMethod=Draft: Bookvault order 3126970, reference OHNA-UK-TEST-001, country GB, 1 copy, production £5.25 + delivery £4.57 = £9.82, status Draft. No address is recorded here.
+
+## The library title, 1 December 2026
+
+The editor: "Yes, all good. Can you continue?". The conductor created the title in his Bookvault library through the API, with no ISBN (Bookvault's placeholder 9679082000027; the KDP ISBN belongs to KDP): 134 colour pages, White 80gsm Bond, Cover Board, matte, perfect bound, 246 x 189 mm, spine 7.37 mm, £5.25 a copy printed in the UK. Both files given by URL with their MD5s (drops 2861068, cover, and 2861070, text; no errors). Status "Awaiting Payment": Bookvault proofs the files only after the £19.95 set-up fee, which waits for his yes.
