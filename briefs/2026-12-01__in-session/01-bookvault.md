@@ -8,3 +8,9 @@ The conductor's reading:
 - Two routes: buyers through a shop connected to Bookvault (no agent sees an address); the editor's own sends through a fulfilment member with API access, one order per yes.
 - The interior goes as it is: Bookvault's help ("What is bleed", read 1 December 2026) asks for bleed only where artwork reaches the trimmed edge, and nothing in the interior does. The cover is redrawn for Bookvault's spine width and 3 mm bleed, once his chosen paper gives the width.
 - The fulfilment member is a draft (team/conductor/staffing/fulfilment/), for security's review and his agreement; nothing staffed, no key, no order yet.
+
+## The first copy, 1 December 2026
+
+The editor: "yeah, let's try to send a printed copy to my uk address", then (chosen in the session) his account's billing address, Delivery Group Tracked Economy, and a draft order he confirms and pays in the portal. The API key was saved at his word on the "Full Access" environment (a network secret for api.bookvault.app; nobody in a session sees it), after the conductor pointed out that every session there can use it.
+
+Placed through the API as a transient order (no title set-up fee; SKU 080UWMPB246H189W: White 80gsm Bond, matte, perfect bound, 246 x 189 mm; 134 colour pages; files from rc2/upload/bookvault/), validated first, then placed with payMethod=Draft: Bookvault order 3126970, reference OHNA-UK-TEST-001, country GB, 1 copy, production £5.25 + delivery £4.57 = £9.82, status Draft. No address is recorded here.
