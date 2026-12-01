@@ -24,3 +24,5 @@ The editor: "Yes, all good. Can you continue?". The conductor created the title 
 The cover was flattened (Bookvault's checker read Chromium's Type 3 fonts as unembedded); the editor uploaded both files in the portal, they passed, and he approved the proof: title 9679082000027 Active. The one-off draft 3126970 (never charged) was cancelled, and the same copy placed as a draft against the title: order 3127454, reference OHNA-UK-TEST-002, GB, 1 copy, Tracked Economy, for him to confirm and pay in the portal. No address recorded.
 
 The editor asked for faster production ("can you change this order ... to have that priority production"). Priced as drafts: Express £14.68, Priority £18.23 (production £5.25 and delivery £4.57 the same; the difference is Bookvault's charge for the level). Kept: order 3127474, OHNA-UK-TEST-Priority, Priority production (about 3 working days), Tracked Economy, £18.23, draft for him to pay; 3127454 (standard) and 3127476 (express) deleted.
+
+Paid by the editor in the portal, with delivery changed to DPD Tracked: order 3127474 Active, Priority production, DPD Tracked (Mon to Fri), £21.74.
