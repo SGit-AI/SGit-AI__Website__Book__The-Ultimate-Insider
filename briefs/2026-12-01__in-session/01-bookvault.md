@@ -18,3 +18,7 @@ Placed through the API as a transient order (no title set-up fee; SKU 080UWMPB24
 ## The library title, 1 December 2026
 
 The editor: "Yes, all good. Can you continue?". The conductor created the title in his Bookvault library through the API, with no ISBN (Bookvault's placeholder 9679082000027; the KDP ISBN belongs to KDP): 134 colour pages, White 80gsm Bond, Cover Board, matte, perfect bound, 246 x 189 mm, spine 7.37 mm, £5.25 a copy printed in the UK. Both files given by URL with their MD5s (drops 2861068, cover, and 2861070, text; no errors). Status "Awaiting Payment": Bookvault proofs the files only after the £19.95 set-up fee, which waits for his yes.
+
+## Approved, and the order moved onto the title, 1 December 2026
+
+The cover was flattened (Bookvault's checker read Chromium's Type 3 fonts as unembedded); the editor uploaded both files in the portal, they passed, and he approved the proof: title 9679082000027 Active. The one-off draft 3126970 (never charged) was cancelled, and the same copy placed as a draft against the title: order 3127454, reference OHNA-UK-TEST-002, GB, 1 copy, Tracked Economy, for him to confirm and pay in the portal. No address recorded.
